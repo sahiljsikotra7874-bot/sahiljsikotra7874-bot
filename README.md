@@ -5,7 +5,7 @@
 
 <br/>
 
-**[Portfolio](https://github.com/sikotrasahil215-jpg)** ·
+**[Portfolio]()** ·
 **[GitHub](https://github.com/sikotrasahil215-jpg)** ·
 **[Sikotra Group](#building-now)** ·
 **[Email](mailto:sahil.j.sikotra7874@gmail.com)**
@@ -38,7 +38,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>DA-IICT (TFWS) Goal</strong> <code>Focus</code><br/><br/>
+      <strong> AI RESEARCHER  Goal</strong> <code>Focus</code><br/><br/>
       <strong>Math & Computing track.</strong><br/>
       <em>C++ & problem solving daily.</em>
     </td>
