@@ -39,15 +39,15 @@ I believe in deep learning, continuous experimentation, and engineering technolo
 
 **Languages**
 
-`Python` `C++` `JavaScript`
+`Python` `C++` `JavaScript` `Rust` `go` 
 
 **AI / ML**
 
-`PyTorch` `Scikit-learn` `NumPy` `Pandas`
+`PyTorch` `Scikit-learn` `NumPy` `Pandas` `Tensorflow`
 
 **Environment**
 
-`Linux` `Git` `GitHub` `VS Code` `Docker`
+`Linux` `Git` `GitHub` `VS Code` `Docker` 
 
 ### 𝟎𝟒 / CURRENT EXPLORATION
 
