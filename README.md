@@ -1,51 +1,81 @@
-<div align="center">
 
-<!-- Top Hero Banner (Upload your dark editorial banner as assets/banner.png in this repo) -->
-<img src="./assets/banner.png" alt="Sahil Sikotra — Sikotra Group Hero Banner" width="100%" />
+<h1 align="center">SAHIL SIKOTRA</h1>
 
-<br/>
+<h3 align="center">
+  AI RESEARCHER · MACHINE LEARNING · AI SECURITY
+</h3>
 
-**[Portfolio]()** ·
-**[GitHub](https://github.com/sikotrasahil215-jpg)** ·
-**[Sikotra Group](#building-now)** ·
-**[Email](mailto:sahil.j.sikotra7874@gmail.com)**
+<p align="center">
+  Exploring intelligence, researching emerging technologies, and building secure AI systems.
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/sahiljsikotra7874-bot">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.instagram.com/_sikotrasahil/?hl=en">Instagram</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:sahil.j.sikotra7874@gmail.com">Email</a>
+</p>
 
-<br/>
+---
 
-## Building now
+### 𝟎𝟏 / ABOUT
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Voyager 1 & 3D Sims</strong> <code>Building now</code><br/><br/>
-      <strong>Interactive 3D simulations.</strong><br/>
-      <em>Voyager 1 viewer, Tesseract & V8.</em><br/><br/>
-      <sub>Three.js · WebGL · Physics</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Sikotra Group</strong> <code>Builder</code><br/><br/>
-      <strong>AI agents & systems prototypes.</strong><br/>
-      <em>Sentinel Core NIDS & workflows.</em><br/><br/>
-      <sub>Python · Docker · OpenClaw</sub>
-    </td>
-  </tr>
-</table>
+I am an independent learner passionate about Artificial Intelligence, Machine Learning, and AI Security.
 
-<br/>
+My interests lie in understanding intelligent systems from first principles, exploring emerging AI architectures, and developing practical solutions.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong> AI RESEARCHER  Goal</strong> <code>Focus</code><br/><br/>
-      <strong>Math & Computing track.</strong><br/>
-      <em>C++ & problem solving daily.</em>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Ahmedabad, India</strong> <code>Base</code><br/><br/>
-      <strong>Dual-boot Linux & Windows.</strong><br/>
-      <em>Shipping prototypes fast.</em>
-    </td>
-  </tr>
-</table>
+I believe in deep learning, continuous experimentation, and engineering technology that makes a meaningful difference.
+
+### 𝟎𝟐 / RESEARCH INTERESTS
+
+- Artificial Intelligence & Deep Learning
+- Machine Learning & Neural Networks
+- Large Language Models (LLMs)
+- AI Security & Model Protection
+- AI Infrastructure & Optimization
+
+### 𝟎𝟑 / TECHNOLOGIES
+
+**Languages**
+
+`Python` `C++` `JavaScript`
+
+**AI / ML**
+
+`PyTorch` `Scikit-learn` `NumPy` `Pandas`
+
+**Environment**
+
+`Linux` `Git` `GitHub` `VS Code` `Docker`
+
+### 𝟎𝟒 / CURRENT EXPLORATION
+
+- Understanding LLM architectures and inference.
+- Experimenting with machine learning models.
+- Exploring vulnerabilities in AI systems.
+- Researching model security and reliability.
+- Building practical AI applications.
+
+### 𝟎𝟓 / PROJECTS & EXPERIMENTS
+
+Using GitHub to document my research journey, experiments, and engineering projects.
+
+**Areas of exploration:**
+- Intelligent AI applications
+- Machine learning experiments
+- LLM security research
+- AI model optimization
+
+### 𝟎𝟔 / GITHUB
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sahiljsikotra7874-bot&show_icons=true&hide_border=true&theme=transparent" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahiljsikotra7874-bot&layout=compact&hide_border=true&theme=transparent" width="48%" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Understand intelligence. Explore the unknown. Secure the future."</i>
+</p>
