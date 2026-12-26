@@ -1,12 +1,12 @@
 
-<h1 align="center">SAHIL SIKOTRA</h1>
+<h1 align="center">  I AM SAHIL SIKOTRA</h1>
 
 <h3 align="center">
-  AI RESEARCHER · MACHINE LEARNING · AI SECURITY
+  AI RESEARCHER · MACHINE LEARNING · DEEPDIVE TECH
 </h3>
 
 <p align="center">
-  Exploring intelligence, researching emerging technologies, and building secure AI systems.
+  Exploring intelligence, researching emerging technologies, and building AI systems.
 </p>
 
 <p align="center">
@@ -67,12 +67,6 @@ Using GitHub to document my research journey, experiments, and engineering proje
 - LLM security research
 - AI model optimization
 
-### 𝟎𝟔 / GITHUB
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sahiljsikotra7874-bot&show_icons=true&hide_border=true&theme=transparent" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahiljsikotra7874-bot&layout=compact&hide_border=true&theme=transparent" width="48%" />
-</p>
 
 ---
 
