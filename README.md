@@ -1,75 +1,37 @@
+# Sahil Sikotra
+### Independent AI researcher · Machine learning · AI security
 
-<h1 align="center">  I AM SAHIL SIKOTRA</h1>
-
-<h3 align="center">
-  AI RESEARCHER · MACHINE LEARNING · DEEPDIVE TECH
-</h3>
-
-<p align="center">
-  Exploring intelligence, researching emerging technologies, and building AI systems.
-</p>
-
-<p align="center">
-  <a href="https://github.com/sahiljsikotra7874-bot">GitHub</a>
-  &nbsp; • &nbsp;
-  <a href="https://www.instagram.com/_sikotrasahil/?hl=en">Instagram</a>
-  &nbsp; • &nbsp;
-  <a href="mailto:sahil.j.sikotra7874@gmail.com">Email</a>
-</p>
+Exploring intelligence. Building practical AI systems. Securing the future.
+![Animated research focus](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7C83FF&width=600&lines=Exploring+intelligence;Building+practical+AI;Securing+the+future)
 
 ---
+## 01 / About
+I'm an independent AI researcher exploring intelligent systems from first principles, emerging AI architectures, and practical solutions. I believe in deep learning, continuous experimentation, and engineering technology that makes a meaningful difference.
 
-### 𝟎𝟏 / ABOUT
+## 02 / Research focus
+| Area | Exploring |
+| :--- | :--- |
+| Intelligence | AI, deep learning, and neural networks |
+| Language models | LLM architectures, inference, and optimization |
+| Security | AI security, model protection, and reliability |
+| Systems | AI infrastructure and practical applications |
 
-I am an independent learner passionate about Artificial Intelligence, Machine Learning, and AI Security.
+## 03 / Current exploration
+Understanding LLM architectures and inference, experimenting with machine learning models, researching AI security and reliability, and building practical AI applications.
 
-My interests lie in understanding intelligent systems from first principles, exploring emerging AI architectures, and developing practical solutions.
+## 04 / Toolkit
+| Category | Technologies |
+| :--- | :--- |
+| Languages | Python, C++, JavaScript, Rust, Go |
+| AI / ML | PyTorch, scikit-learn, NumPy, Pandas, TensorFlow |
+| Environment | Linux, Git, GitHub, VS Code, Docker |
 
-I believe in deep learning, continuous experimentation, and engineering technology that makes a meaningful difference.
+## 05 / Projects & experiments
+I use GitHub to document my research journey, experiments, and engineering projects—from intelligent applications and machine learning experiments to LLM security and model optimization.
 
-### 𝟎𝟐 / RESEARCH INTERESTS
-
-- Artificial Intelligence & Deep Learning
-- Machine Learning & Neural Networks
-- Large Language Models (LLMs)
-- AI Security & Model Protection
-- AI Infrastructure & Optimization
-
-### 𝟎𝟑 / TECHNOLOGIES
-
-**Languages**
-
-`Python` `C++` `JavaScript` `Rust` `go` 
-
-**AI / ML**
-
-`PyTorch` `Scikit-learn` `NumPy` `Pandas` `Tensorflow`
-
-**Environment**
-
-`Linux` `Git` `GitHub` `VS Code` `Docker` 
-
-### 𝟎𝟒 / CURRENT EXPLORATION
-
-- Understanding LLM architectures and inference.
-- Experimenting with machine learning models.
-- Exploring vulnerabilities in AI systems.
-- Researching model security and reliability.
-- Building practical AI applications.
-
-### 𝟎𝟓 / PROJECTS & EXPERIMENTS
-
-Using GitHub to document my research journey, experiments, and engineering projects.
-
-**Areas of exploration:**
-- Intelligent AI applications
-- Machine learning experiments
-- LLM security research
-- AI model optimization
-
+## Connect
+[GitHub](https://github.com/sahiljsikotra7874-bot) · [Instagram](https://www.instagram.com/_sikotrasahil/?hl=en) · [Email](mailto:sahil.j.sikotra7874@gmail.com)
 
 ---
-
-<p align="center">
-  <i>"Understand intelligence. Explore the unknown. Secure the future."</i>
-</p>
+> Understand intelligence. Explore the unknown. Secure the future.
+> 
